@@ -1,3 +1,17 @@
+# Introduction & credits
+These comments and examples are copied from root670's Cheat Device repository, so not all codetypes behave exactly the same way on PCSX2.
+
+In order to use these in a PCSX2 pnach file, all you gotta do is add a couple words.
+
+Before:
+```
+203C5104 4000C3FF
+```
+After:
+```
+patch=1,EE,203C5104,extended,4000C3FF
+```
+
 # Constant Write
 **Constantly writes the value @v to address @a.**
 
